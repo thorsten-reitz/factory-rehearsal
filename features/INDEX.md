@@ -7,8 +7,8 @@ Next free ID: PROJ-8
 | ID | Feature | Status | Folder |
 |----|---------|--------|--------|
 | PROJ-1 | Convert metres to kilometres | Done | [PROJ-1-to-km](PROJ-1-to-km/) |
-| PROJ-2 | Midpoint of a segment | Planned | [PROJ-2-midpoint](PROJ-2-midpoint/) |
-| PROJ-3 | Bounding box of a road | Planned | [PROJ-3-bounds](PROJ-3-bounds/) |
+| PROJ-2 | Midpoint of a segment | Done | [PROJ-2-midpoint](PROJ-2-midpoint/) |
+| PROJ-3 | Bounding box of a road | Done | [PROJ-3-bounds](PROJ-3-bounds/) |
 | PROJ-4 | Reverse the direction of a road | Planned | [PROJ-4-reverse](PROJ-4-reverse/) |
 | PROJ-5 | Check whether a road is closed | Planned | [PROJ-5-is-closed](PROJ-5-is-closed/) |
 | PROJ-6 | Longest segment of a road | Planned | [PROJ-6-longest](PROJ-6-longest/) |
