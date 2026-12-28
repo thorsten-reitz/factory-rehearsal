@@ -1,6 +1,3 @@
 # Briefing
 
-> Hier kommt alles rein, was du zum Projekt schon weißt: Kundenbriefing, Idee, Notizen, Vorgaben, Links.
-> Format egal. `/init` liest diese Datei und fragt danach nur noch, was fehlt.
-
-_Noch leer._
+Disposable project for the [release rehearsal](https://github.com/thorsten-reitz/software-factory/blob/v0.6.0/docs/workbench-release.md) of Software Factory issue 233. Its features are deliberately small, unambiguous and independent of each other.

@@ -1,10 +1,11 @@
-# Factory Template
+# Factory rehearsal
 
-Vorlage für neue Projekte, die über die [Software Factory](https://github.com/thorsten-reitz/software-factory) laufen. Stack-unabhängig: Den Stack legst du beim Start mit `/init` fest.
+A disposable project for rehearsing [Software Factory](https://github.com/thorsten-reitz/software-factory) releases on a staging server. The road data is synthetic and nothing here runs in production.
 
-## Neues Projekt
-- Auf GitHub: **Use this template**, oder mit dem Factory-Repo: `./scripts/new-project.sh mein-projekt`
-- Briefing in `docs/briefing.md` legen
-- Claude Code im Projekt starten: `/init`
+```sh
+npm ci
+npm test
+node cli.js length 0,0 3,4
+```
 
-Mehr in [CLAUDE.md](CLAUDE.md).
+Each command is one file in `src/commands`. See [the rehearsal issues](docs/rehearsal/README.md) for what to submit and when.
