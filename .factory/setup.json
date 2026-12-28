@@ -1,7 +1,8 @@
 {
-  "_hinweis": "Wird mit /init passend zum Stack ausgefüllt. Die Factory nutzt diese Befehle in jedem Job.",
-  "install": "",
-  "dev": "",
-  "preview": "",
-  "checks": {}
+  "language": "en",
+  "install": "npm ci",
+  "preview": false,
+  "checks": {
+    "test": "npm test"
+  }
 }

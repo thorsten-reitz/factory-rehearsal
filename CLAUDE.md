@@ -1,22 +1,23 @@
-# Projekt-Karte
+# Project map
 
-Dieses Projekt läuft über die **Software Factory**.
+A disposable project for rehearsing Software Factory releases. Attach it to the staging factory only.
 
-## Ablauf
-1. `/init`: einmal zu Beginn. Liest `docs/briefing.md`, legt Vision (`docs/PRD.md`), Stack (`docs/stack.md`), Design (`docs/design-system.md`) und Feature-Karte (`features/INDEX.md`) fest und richtet das Projekt-Grundgerüst ein.
-2. `/write-spec PROJ-X`: Spec für ein Feature im Interview erarbeiten → `features/PROJ-X-name/spec.md`. Die Spec ist der Vertrag.
-3. `/to-factory PROJ-X`: an die Factory übergeben. Die Factory baut, testet und öffnet einen Pull Request.
-4. Pull Request prüfen (inkl. Vorschau-Link) und mergen.
+## Where things are
+- `docs/stack.md`: technical decisions and conventions (binding for the factory)
+- `docs/PRD.md`: purpose and goals
+- `features/`: feature overview and one `spec.md` per feature. The factory adds `design.md` and `qa-report.md`
+- `docs/rehearsal/`: issue texts and the order in which to submit them
+- `.factory/setup.json`: how the project is installed and checked
 
-## Wo was liegt
-- `docs/briefing.md`: Ausgangslage
-- `docs/PRD.md`: Vision und Ziele
-- `docs/stack.md`: Technik-Entscheidungen und Konventionen (verbindlich für die Factory)
-- `docs/design-system.md`: Gestaltung
-- `features/`: Feature-Karte und pro Feature `spec.md` (du), `design.md` + `qa-report.md` (Factory)
-- `.factory/setup.json`: wie installiert, gestartet und geprüft wird
-- `.factory/Dockerfile` (optional): zusätzliche Werkzeuge für die Factory, falls der Stack nicht auf Node läuft
+## Rules
+- Spec first, then the implementation. No feature without a `spec.md`.
+- Commits: `type(PROJ-X): description`
 
-## Regeln
-- Erst die Spec, dann die Umsetzung. Kein Feature ohne `spec.md`.
-- Commits: `typ(PROJ-X): Beschreibung`
+## Git workflow
+- Every change goes through a pull request: create a branch, commit, push the branch, `gh pr create`. Never push to `main`, not even for docs, spec fixes or one-line changes, and not right after `/init`.
+- Never rely on bypassing the branch rulesets. If push output shows "Bypassed rule violations", stop and tell the user. Don't trim push output.
+- Ask before pushing a branch.
+- The user merges pull requests. Never run `gh pr merge` and never use `--admin` or `--auto`.
+- Rebase merges only. When a branch conflicts with `main`, rebase it onto current `main` and force-push the branch, after asking. Don't merge `main` into it.
+- Branch names: `type/short-topic`.
+- The factory reads specs from `main`. Merge a spec change before `/to-factory`.

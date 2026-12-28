@@ -1,21 +1,19 @@
 # Product Requirements Document
 
-> Wird mit `/init` ausgefüllt.
-
 ## Vision
-_Was entsteht hier und warum?_
+A small command-line tool with synthetic road data. It gives a staging factory real work to check, build, accept and open pull requests for.
 
-## Zielgruppe
-_Wer nutzt das Produkt? Welche Bedürfnisse und Probleme haben diese Menschen?_
+## Users
+The operator of a Software Factory who rehearses a release.
 
-## Kernfunktionen (Roadmap)
-_Zwei, drei Sätze: was das MVP können muss, was bewusst später kommt. Die Feature-Liste steht in `features/INDEX.md`._
+## Core features
+Independent commands on points and roads. See [features/INDEX.md](../features/INDEX.md).
 
-## Erfolgskriterien
-_Woran merkst du, dass das Produkt funktioniert?_
+## Success criteria
+A feature passes check, build, acceptance and CI on the first attempt when the factory works correctly.
 
-## Rahmenbedingungen
-_Zeit, Budget, Team, technische Vorgaben, Datenschutz, Hosting._
+## Constraints
+No dependencies, services, credentials or real data.
 
-## Nicht-Ziele
-_Was wird in dieser Version bewusst nicht gebaut?_
+## Non-goals
+A useful road tool, a web interface, a release or a deployment.
