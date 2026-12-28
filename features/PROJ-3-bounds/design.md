@@ -42,3 +42,6 @@ At the load from the spec, at most 1,000 arguments per call:
 
 ## Decision Log
 - **Decision:** find the smallest and largest value of x and of y separately | **Simpler alternative:** print the first and last point after sorting the points | **Why not enough:** in AC-1 and AC-3 the corners combine the x of one point with the y of another (2026-12-28)
+
+## Implementation
+Built as planned: the command in `src/commands/bounds.js` and its tests in `test/bounds.test.js`. No deviations.
