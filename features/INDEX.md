@@ -6,7 +6,7 @@ Next free ID: PROJ-8
 
 | ID | Feature | Status | Folder |
 |----|---------|--------|--------|
-| PROJ-1 | Convert metres to kilometres | Planned | [PROJ-1-to-km](PROJ-1-to-km/) |
+| PROJ-1 | Convert metres to kilometres | Done | [PROJ-1-to-km](PROJ-1-to-km/) |
 | PROJ-2 | Midpoint of a segment | Planned | [PROJ-2-midpoint](PROJ-2-midpoint/) |
 | PROJ-3 | Bounding box of a road | Planned | [PROJ-3-bounds](PROJ-3-bounds/) |
 | PROJ-4 | Reverse the direction of a road | Planned | [PROJ-4-reverse](PROJ-4-reverse/) |
