@@ -42,3 +42,6 @@ At the load from the spec, at most 1,000 arguments per call:
 
 ## Decision Log
 - **Decision:** the limit of 1,000 arguments includes the offset, so one call accepts up to 999 points | **Alternative:** check the offset separately and accept 1,000 points besides it | **Why not:** the spec limits the command to 1,000 arguments, and one shared check covers all edge cases (2026-12-28)
+
+## Implementation
+Built as planned: the command in `src/commands/shift.js` and its tests in `test/shift.test.js`. No deviations.
