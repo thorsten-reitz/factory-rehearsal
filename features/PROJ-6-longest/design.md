@@ -43,3 +43,6 @@ At the load from the spec, at most 1,000 arguments per call:
 
 ## Decision Log
 - **Decision:** calculate the distance inside the new command, as `length` does | **Alternative:** move the distance calculation into a shared helper used by both commands | **Why not:** the Technical Constraints keep the shared helpers unchanged, and the calculation is a single expression (2026-12-28)
+
+## Implementation
+Built as planned: the command in `src/commands/longest.js` and its tests in `test/longest.test.js`. No deviations.
