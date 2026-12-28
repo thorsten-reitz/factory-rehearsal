@@ -42,3 +42,6 @@ At the load from the spec, at most 1,000 arguments per call:
 
 ## Decision Log
 - **Decision:** compare the coordinates as numbers | **Simpler alternative:** compare the first and last argument as typed | **Why not enough:** AC-3 expects `1.0,2` and `1,2.00` to be equal (2026-12-28)
+
+## Implementation
+Built as planned: the command in `src/commands/is-closed.js` and its tests in `test/is-closed.test.js`. No deviations.
