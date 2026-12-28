@@ -42,3 +42,6 @@ At the load from the spec, at most 1,000 arguments per call:
 
 ## Decision Log
 - **Decision:** read every point as numbers and format it again | **Simpler alternative:** print the arguments as typed, in reverse order | **Why not enough:** AC-3 expects `1.50` to become `1.5`, and EC-2 and EC-3 need the input check (2026-12-28)
+
+## Implementation
+Built as planned: the command in `src/commands/reverse.js` and its tests in `test/reverse.test.js`. No deviations.
